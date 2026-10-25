@@ -23,6 +23,10 @@ This is a **public repository**: anyone can browse, download, clone and fork it.
 
 “Fruit & *coffee time*” follows the family's description of the nursery's fruit-break name; it does not suggest giving coffee to children. The app is intended for short, accompanied sessions of about 5–8 minutes, without compulsory speaking, scores or timers.
 
+### iPhone and iPad version
+
+The `feature/ios-ipados17` branch adds an iOS/iPadOS 17+ app. See [mobile setup and testing](docs/ios-ipados17.md) for Xcode instructions and supported devices. iPhone X is excluded.
+
 ### Requirements
 
 | Requirement | Notes |
@@ -446,3 +450,7 @@ git push origin main
 | `docs/` | 产品设计、技术方案与实现记录。 |
 
 不要提交 `.env*`、密钥、`node_modules/`、`dist/`、`release/`、生成 WAV 或安装包。源码图片素材与构建产物是不同的内容。公开仓库及其干净历史不包含家庭照片，请将自己的照片留在本机，不放入公共资源目录。目前尚未添加许可证文件，不应默认认为代码或照片已经授予开源再分发许可。
+
+### iPhone 与 iPad 版本
+
+`feature/ios-ipados17` 分支新增 iOS/iPadOS 17+ 版本。请参阅 [移动端运行说明](docs/ios-ipados17.md)，了解 Xcode 操作、适配范围和测试方法。iPhone X 不支持 iOS 17。

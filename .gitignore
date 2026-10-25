@@ -29,3 +29,12 @@ assets/private/
 assets/images/matthew-welcome.jpg
 assets/images/matthew-welcome.jpeg
 assets/images/matthew-welcome.png
+
+# Mobile generated resources and Xcode user data
+ios/Generated/
+ios/DerivedData/
+*.xcuserstate
+xcuserdata/
+*.ipa
+# Also ignore a shared dependency-directory symlink in local development.
+node_modules

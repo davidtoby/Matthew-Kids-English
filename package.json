@@ -22,7 +22,11 @@
     "audio:preview": "node scripts/generate-openai-audio.mjs --preview",
     "audio:openai": "node scripts/generate-openai-audio.mjs",
     "audio:marin": "node scripts/generate-openai-audio.mjs --voice marin",
-    "audio:preview:marin": "node scripts/generate-openai-audio.mjs --voice marin --preview"
+    "audio:preview:marin": "node scripts/generate-openai-audio.mjs --voice marin --preview",
+    "ios:prepare": "npm run build && node scripts/prepare-ios.mjs",
+    "ios:open": "open ios/MatthewKidsEnglish.xcodeproj",
+    "ios:build": "xcodebuild -project ios/MatthewKidsEnglish.xcodeproj -scheme MatthewKidsEnglish -configuration Debug -sdk iphonesimulator -destination \"generic/platform=iOS Simulator\" -derivedDataPath ios/DerivedData CODE_SIGNING_ALLOWED=NO build",
+    "test:ios:native": "node scripts/test-ios-native.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",
