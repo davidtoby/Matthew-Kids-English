@@ -1,0 +1,318 @@
+[
+  {
+    "id": "arrival",
+    "icon": "🏡",
+    "title": "Hello, nursery!",
+    "zh": "入园与打招呼",
+    "tip": "到园先看着老师挥手说 Hello 或 Good morning，遇见小朋友可以说 Hi。先示范，不强迫开口；用 Please 和 Thank you 表达礼貌。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "hello",
+        "en": "Hello.",
+        "zh": "你好"
+      },
+      {
+        "id": "come",
+        "en": "Come here.",
+        "zh": "到这里来"
+      },
+      {
+        "id": "morning",
+        "en": "Good morning.",
+        "zh": "早上好"
+      },
+      {
+        "id": "hi",
+        "en": "Hi!",
+        "zh": "嗨！（和小朋友打招呼）"
+      },
+      {
+        "id": "please",
+        "en": "Please.",
+        "zh": "请"
+      }
+    ]
+  },
+  {
+    "id": "warmup",
+    "icon": "🎵",
+    "title": "Sing & warm up",
+    "zh": "唱歌与热身",
+    "tip": "和 Matthew 一起拍手、站起来、坐下来，让动作帮助理解。先玩指令游戏，不需要背歌词。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "sing",
+        "en": "Let's sing.",
+        "zh": "我们一起唱歌吧"
+      },
+      {
+        "id": "clap",
+        "en": "Clap your hands.",
+        "zh": "拍拍手"
+      },
+      {
+        "id": "stand",
+        "en": "Stand up.",
+        "zh": "站起来"
+      },
+      {
+        "id": "sit",
+        "en": "Sit down.",
+        "zh": "坐下来"
+      }
+    ]
+  },
+  {
+    "id": "garden",
+    "icon": "🌳",
+    "title": "Go to the garden",
+    "zh": "去花园玩",
+    "tip": "出门前用玩偶演示穿外套、排队，然后到花园玩。每天不一定都到户外，按当天老师安排即可。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "garden",
+        "en": "Let's go to the garden.",
+        "zh": "我们去花园吧"
+      },
+      {
+        "id": "coat",
+        "en": "Put your coat on.",
+        "zh": "穿上外套"
+      },
+      {
+        "id": "line",
+        "en": "Line up, please.",
+        "zh": "请排好队"
+      },
+      {
+        "id": "outside",
+        "en": "Let's play outside.",
+        "zh": "我们去外面玩吧"
+      }
+    ]
+  },
+  {
+    "id": "play",
+    "icon": "🚂",
+    "title": "Time to play",
+    "zh": "室内玩耍与交朋友",
+    "tip": "拿两辆玩具车练习 My turn / Your turn，用玩偶问 Can I play?；需要帮助找老师说 Help, please，碰到别人可以说 Sorry。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "join",
+        "en": "Can I play?",
+        "zh": "我可以一起玩吗"
+      },
+      {
+        "id": "mine",
+        "en": "My turn?",
+        "zh": "轮到我了吗"
+      },
+      {
+        "id": "yours",
+        "en": "Your turn.",
+        "zh": "轮到你了"
+      },
+      {
+        "id": "help",
+        "en": "Help, please.",
+        "zh": "请帮帮我"
+      },
+      {
+        "id": "sorry",
+        "en": "Sorry.",
+        "zh": "对不起"
+      }
+    ]
+  },
+  {
+    "id": "snack",
+    "icon": "🍎",
+    "title": "Fruit & coffee time",
+    "zh": "吃水果与喝水",
+    "tip": "园里如果把水果时间叫 coffee time，就把这个声音与吃水果联系起来；这里不是让孩子喝咖啡。可再向老师确认叫法。用水果和杯子练习 Fruit, please、Water, please、More, please 和 Thank you。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "snack",
+        "en": "Snack time.",
+        "zh": "点心时间到了"
+      },
+      {
+        "id": "coffee",
+        "en": "Coffee time.",
+        "zh": "园内叫法：水果点心时间（不是喝咖啡）"
+      },
+      {
+        "id": "fruit",
+        "en": "Fruit, please.",
+        "zh": "请给我水果"
+      },
+      {
+        "id": "water",
+        "en": "Water, please.",
+        "zh": "请给我水"
+      },
+      {
+        "id": "more",
+        "en": "More, please.",
+        "zh": "请再给我一点"
+      },
+      {
+        "id": "thanks",
+        "en": "Thank you.",
+        "zh": "谢谢"
+      }
+    ],
+    "titleEmphasis": "coffee time"
+  },
+  {
+    "id": "tidy",
+    "icon": "🧺",
+    "title": "Tidy-up time",
+    "zh": "一起收拾整理",
+    "tip": "玩完先收拾一个玩具，配合 Tidy up，再一起把玩具放回篮子。可以鼓励孩子说 I can help。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "tidy",
+        "en": "Tidy up.",
+        "zh": "收拾玩具"
+      },
+      {
+        "id": "toys-away",
+        "en": "Put the toys away.",
+        "zh": "把玩具收起来"
+      },
+      {
+        "id": "help-tidy",
+        "en": "I can help.",
+        "zh": "我可以帮忙"
+      }
+    ]
+  },
+  {
+    "id": "story",
+    "icon": "📚",
+    "title": "Story time",
+    "zh": "听故事与看书",
+    "tip": "用他喜欢的绘本，先说 Story time，再一起坐下读；允许指图选书，不要求听懂整本故事。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "story",
+        "en": "Story time.",
+        "zh": "讲故事时间到了"
+      },
+      {
+        "id": "listen",
+        "en": "Listen, please.",
+        "zh": "请听一听"
+      },
+      {
+        "id": "book",
+        "en": "A book, please.",
+        "zh": "请给我一本书"
+      },
+      {
+        "id": "read",
+        "en": "Can we read a book?",
+        "zh": "我们可以读一本书吗"
+      }
+    ]
+  },
+  {
+    "id": "lunch",
+    "icon": "🍽️",
+    "title": "Lunch time",
+    "zh": "吃午饭",
+    "tip": "拿玩具餐具预演午饭；可以用 I'm hungry 表达饿了，吃完说 All done。按实际接回时间安排，不要求吃完所有食物。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "lunch",
+        "en": "Lunch time.",
+        "zh": "午饭时间到了"
+      },
+      {
+        "id": "hungry",
+        "en": "I'm hungry.",
+        "zh": "我饿了"
+      },
+      {
+        "id": "eat",
+        "en": "Let's eat.",
+        "zh": "我们吃饭吧"
+      },
+      {
+        "id": "done",
+        "en": "All done.",
+        "zh": "好了／吃完了"
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "icon": "👋",
+    "title": "Time to go home",
+    "zh": "家长来接与回家",
+    "tip": "家人来接时再说 Home time，向老师和小朋友说 Goodbye。See you tomorrow 可作为告别练习；周末不必逐字套用，也不承诺家人马上到。",
+    "kind": "daily",
+    "phrases": [
+      {
+        "id": "home-time",
+        "en": "Home time.",
+        "zh": "回家时间到了"
+      },
+      {
+        "id": "goodbye",
+        "en": "Goodbye.",
+        "zh": "再见"
+      },
+      {
+        "id": "see-you",
+        "en": "See you tomorrow.",
+        "zh": "明天见"
+      }
+    ]
+  },
+  {
+    "id": "care",
+    "icon": "🚽",
+    "title": "Tell my teacher",
+    "zh": "我想上厕所",
+    "tip": "重点：刚有尿意或便意时就去找老师，指厕所并说 I need a wee, please 或 I need a poo, please；来不及说长句，先说 Toilet, please 也可以。不要求忍着，也不用等某个活动结束。家长与老师约定相同说法，接纳手势或中文，温和回应而不责备。",
+    "kind": "support",
+    "phrases": [
+      {
+        "id": "wee",
+        "en": "I need a wee, please.",
+        "zh": "老师，我要尿尿（有感觉就提前说）"
+      },
+      {
+        "id": "poo",
+        "en": "I need a poo, please.",
+        "zh": "老师，我要拉屎（有感觉就提前说）"
+      },
+      {
+        "id": "toilet",
+        "en": "Toilet, please.",
+        "zh": "我想上厕所"
+      },
+      {
+        "id": "toilet-help",
+        "en": "Can you help me, please?",
+        "zh": "你能帮帮我吗"
+      },
+      {
+        "id": "wash",
+        "en": "Wash your hands.",
+        "zh": "洗洗手"
+      }
+    ]
+  }
+]

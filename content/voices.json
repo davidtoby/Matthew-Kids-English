@@ -1,0 +1,38 @@
+[
+  {
+    "id": "shelley",
+    "systemName": "Shelley (English (UK))",
+    "label": "Shelley · 英式女声",
+    "description": "默认女声，先试听是否适合 Matthew",
+    "rate": 145
+  },
+  {
+    "id": "flo",
+    "systemName": "Flo (English (UK))",
+    "label": "Flo · 英式女声",
+    "description": "另一种女声音色，可对比试听",
+    "rate": 145
+  },
+  {
+    "id": "daniel",
+    "systemName": "Daniel",
+    "label": "Daniel · 英式男声",
+    "description": "保留原来的男声作为选择",
+    "rate": 145
+  },
+  {
+    "id": "openai-coral",
+    "provider": "openai",
+    "label": "OpenAI Coral · 自然女声",
+    "description": "AI 生成的女声，按温柔、清晰的英国幼儿园老师风格配音；不是真人录音",
+    "apiVoice": "coral"
+  },
+  {
+    "id": "openai-marin",
+    "provider": "openai",
+    "apiVoice": "marin",
+    "vibe": "Sincere",
+    "label": "OpenAI Marin · Sincere 女声",
+    "description": "真诚、温暖、自然清晰的 AI 女声，采用 Sincere 风格，稍慢语速与英式英语要求；不是真人录音。"
+  }
+]

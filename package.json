@@ -1,0 +1,65 @@
+{
+  "name": "matthew-kids-english",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "desktop": "electron .",
+    "start": "npm run build && electron .",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "test:ui": "vitest run",
+    "verify": "npm run test:secrets && npm test && npm run test:ui && npm run build",
+    "pack": "npm run verify && electron-builder --mac --arm64 --dir",
+    "audio:prepare": "node scripts/prepare-audio.mjs",
+    "prestart": "npm run audio:prepare",
+    "prepack": "npm run audio:prepare",
+    "openai:setup": "python3 scripts/setup-openai.py",
+    "openai:check": "node scripts/openai-key.mjs",
+    "test:secrets": "python3 tests/test_openai_setup.py && node --test tests/openai-key.test.mjs",
+    "audio:preview": "node scripts/generate-openai-audio.mjs --preview",
+    "audio:openai": "node scripts/generate-openai-audio.mjs",
+    "audio:marin": "node scripts/generate-openai-audio.mjs --voice marin",
+    "audio:preview:marin": "node scripts/generate-openai-audio.mjs --voice marin --preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^45.0.0",
+    "electron-builder": "^26.0.0",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^4.1.12"
+  },
+  "build": {
+    "appId": "family.matthew.english",
+    "productName": "Matthew Kids English",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "content/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "target": {
+        "target": "dir",
+        "arch": [
+          "arm64"
+        ]
+      },
+      "category": "public.app-category.education"
+    }
+  }
+}

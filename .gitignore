@@ -1,0 +1,31 @@
+node_modules/
+dist/
+release/
+.DS_Store
+*.log
+
+# Generated media and desktop/test build outputs
+assets/audio/**/*.wav
+assets/audio/*.wav
+*.app/
+*.dmg
+*.zip
+*.blockmap
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Local secrets (never commit or include in app bundles)
+.env
+.env.*
+!.env.example
+__pycache__/
+.openai-key-*
+
+# Private welcome photos: runtime-only, never source or build assets
+photo/
+assets/private/
+assets/images/matthew-welcome.jpg
+assets/images/matthew-welcome.jpeg
+assets/images/matthew-welcome.png
