@@ -2,22 +2,22 @@
 
 ## English
 
-This branch adds a SwiftUI + WKWebView app reusing the React learning activities. Electron remains the macOS app. The mobile app includes all 10 scenes, listening games, five offline voice packs, voice/volume settings and device-local learning history. It makes no OpenAI requests at runtime.
+The `main` branch includes a SwiftUI + WKWebView app reusing the React learning activities. Electron remains the macOS app. The mobile app includes all 10 scenes, listening games, five offline voice packs, voice/volume settings and device-local learning history. It makes no OpenAI requests at runtime.
 
 Minimum OS: **iOS / iPadOS 17**. This includes iPad Pro 12.9-inch (2nd generation) running iPadOS 17, and iPhone XS/XR or newer. **iPhone X cannot run iOS 17 and is excluded.** The deployment target does not mean every device has been physically tested.
 
 ### Get this version
 
 ```bash
-git clone --branch feature/ios-ipados17 https://github.com/davidtoby/Matthew-Kids-English.git
+git clone https://github.com/davidtoby/Matthew-Kids-English.git
 cd Matthew-Kids-English
 ```
 
-For an existing clone, commit or stash local changes first, then run `git fetch origin` and `git switch --track origin/feature/ios-ipados17` (or `git switch feature/ios-ipados17` if the local branch already exists).
+For an existing clone, commit or stash local changes first, then run `git switch main` and `git pull --ff-only origin main`. The mobile target is already merged into main.
 
 ### Prepare and run on a Mac
 
-Install Xcode and its iOS Simulator runtime, Node.js and Python 3. From this branch's project directory:
+Install Xcode and its iOS Simulator runtime, Node.js and Python 3. From the main checkout's project directory:
 
 ```bash
 npm ci
@@ -53,17 +53,17 @@ Build resources, WAV files, DerivedData, API keys and personal photos are ignore
 
 ## 中文
 
-本分支新增 **SwiftUI + WKWebView** 移动端，复用 React 学习界面；macOS 版本继续使用 Electron。包含 10 个场景、听音小游戏、5 套离线声音、声音/音量设置及设备内学习记录，使用时不调用 OpenAI。
+`main` 分支已包含 **SwiftUI + WKWebView** 移动端，复用 React 学习界面；macOS 版本继续使用 Electron。包含 10 个场景、听音小游戏、5 套离线声音、声音/音量设置及设备内学习记录，使用时不调用 OpenAI。
 
 最低版本为 **iOS / iPadOS 17**：支持升级至 iPadOS 17 的 iPad Pro 12.9 英寸第二代，以及 iPhone XS/XR 和更新机型。**iPhone X 无法升级 iOS 17，因此不在支持范围内。** 设置最低版本不代表已对所有设备完成真机验证。
 
 ### 获取本版本
 
-首次下载可使用上面的 `git clone --branch feature/ios-ipados17` 命令。已有克隆请先提交或暂存本地修改，再执行 `git fetch origin` 和 `git switch --track origin/feature/ios-ipados17`；已有同名本地分支时直接 `git switch feature/ios-ipados17`。
+首次下载可使用上面的 `git clone` 命令。已有克隆请先提交或暂存本地修改，再执行 `git switch main` 和 `git pull --ff-only origin main`。移动端已合并至 main，无需切换功能分支。
 
 ### 在 Mac 上准备和运行
 
-安装 Xcode、可用的 iOS Simulator 运行环境、Node.js 和 Python 3。进入本分支的项目目录，按英文部分命令执行。全新下载需要先按 README 配置 API Key 并生成音频；已有完整 WAV 文件可直接执行 `npm run ios:prepare`。OpenAI 音频生成可能产生 API 费用，App 日常播放无需 Key 或联网。
+安装 Xcode、可用的 iOS Simulator 运行环境、Node.js 和 Python 3。进入 main 分支的项目目录，按英文部分命令执行。全新下载需要先按 README 配置 API Key 并生成音频；已有完整 WAV 文件可直接执行 `npm run ios:prepare`。OpenAI 音频生成可能产生 API 费用，App 日常播放无需 Key 或联网。
 
 `npm run ios:open` 打开工程后，选择 **MatthewKidsEnglish** 和已安装的 iPhone/iPad 模拟器，按 **⌘R**。`ios:build` 只是编译，不会自动启动。真机运行需要连接并信任设备，在 Signing & Capabilities 中选择自己的开发 Team，必要时使用独立 Bundle Identifier。不要提交个人签名设置。
 
